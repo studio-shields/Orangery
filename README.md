@@ -9,7 +9,7 @@ Två typer:
 - **Feature-blueprints** — något du bygger i koden (datamodell, API,
   UI, system-prompt). Följer 9-sektions-strukturen nedan.
 - **Operations-blueprints** — manuella rutiner utanför koden
-  (säkerhetscheckista, runbooks, incident response). Följer en struktur
+  (säkerhetschecklista, runbooks, incident response). Följer en struktur
   som passar deras innehåll.
 
 Varje blueprint är en markdown-fil som ska kunna implementeras eller köras
@@ -34,7 +34,7 @@ för din stack, och köra den lokalt.
 | Namn | Typ | Beskrivning | Status | Länk |
 |---|---|---|---|---|
 | **ticket-master** | feature | Chatta med Opus om utvecklingsidéer → spara samtalet som strukturerad utvecklings-ticket i Postgres. Admin-gated brainstorm-yta + ticket-lista. | `stable` | [`ticket-master/`](./ticket-master/README.md) |
-| **security-checklist** | operations | Portabel säkerhetscheckista för solo-grundare/småteam SaaS — MFA, backups, DPA, extern granskning. Fasindelad. Med valfri bilaga för att rendera som interaktiv admin-sida. | `stable` | [`security-checklist/`](./security-checklist/README.md) |
+| **security-checklist** | operations | Portabel säkerhetschecklista för solo-grundare/småteam SaaS — MFA, backups, DPA, extern granskning. Fasindelad, taggad per projekttyp (AI/e-post/betalningar/team/EU), med stack-mappning och valfri interaktiv admin-sida. | `stable` | [`security-checklist/`](./security-checklist/README.md) |
 
 **Status-betydelser:**
 
