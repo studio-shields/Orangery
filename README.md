@@ -1,13 +1,19 @@
 # Orangery
 
-Ett kurerat bibliotek av **feature-blueprints** — självständiga specs
-designade att klistras in i Claude/Opus-sessioner för att snabbt bygga
-återkommande funktioner i nya appar.
+Ett kurerat bibliotek av **blueprints** — självständiga specs designade
+att klistras in i Claude/Opus-sessioner för att snabbt bygga eller etablera
+återkommande saker i nya appar.
 
-Varje blueprint är en markdown-fil som beskriver allt en annan Opus-session
-behöver för att implementera funktionen rakt av — datamodell, system-prompt,
-API-routes, UI-komponenter, bygg-ordning, säkerhetsöverväganden — utan att
-ha sett originalprojektet.
+Två typer:
+
+- **Feature-blueprints** — något du bygger i koden (datamodell, API,
+  UI, system-prompt). Följer 9-sektions-strukturen nedan.
+- **Operations-blueprints** — manuella rutiner utanför koden
+  (säkerhetscheckista, runbooks, incident response). Följer en struktur
+  som passar deras innehåll.
+
+Varje blueprint är en markdown-fil som ska kunna implementeras eller köras
+av en annan Opus-session utan att ha sett originalprojektet.
 
 ## Hur du använder en blueprint
 
@@ -25,9 +31,10 @@ för din stack, och köra den lokalt.
 
 ## Blueprints
 
-| Namn | Beskrivning | Status | Länk |
-|---|---|---|---|
-| **ticket-master** | Chatta med Opus om utvecklingsidéer → spara samtalet som strukturerad utvecklings-ticket i Postgres. Admin-gated brainstorm-yta + ticket-lista. | `stable` | [`ticket-master/`](./ticket-master/README.md) |
+| Namn | Typ | Beskrivning | Status | Länk |
+|---|---|---|---|---|
+| **ticket-master** | feature | Chatta med Opus om utvecklingsidéer → spara samtalet som strukturerad utvecklings-ticket i Postgres. Admin-gated brainstorm-yta + ticket-lista. | `stable` | [`ticket-master/`](./ticket-master/README.md) |
+| **security-checklist** | operations | Portabel säkerhetscheckista för solo-grundare/småteam SaaS — MFA, backups, DPA, extern granskning. Fasindelad. Med valfri bilaga för att rendera som interaktiv admin-sida. | `stable` | [`security-checklist/`](./security-checklist/README.md) |
 
 **Status-betydelser:**
 
@@ -46,8 +53,10 @@ för din stack, och köra den lokalt.
 
 ## Konventioner
 
-Varje blueprint är en mapp med en `README.md` som följer denna
-9-sektions-struktur:
+Varje blueprint är en mapp med en `README.md` och en header som anger
+status, typ och stack.
+
+**Feature-blueprints** följer denna 9-sektions-struktur:
 
 1. **Vad är det?** — kort intro, värdet, vem det är för.
 2. **Datamodell** — SQL-migrations, tabellscheman, RLS-policies, vilken
@@ -61,6 +70,11 @@ Varje blueprint är en mapp med en `README.md` som följer denna
    till klart. Varje steg verifierbart för sig.
 8. **Inte i v1** — vad som medvetet utelämnas från första versionen.
 9. **Sammanfattning på en mening** — TL;DR.
+
+**Operations-blueprints** följer en struktur som passar deras innehåll
+(checklistor i faser, runbook-steg, incident-flöden) och flaggar
+avvikelsen från 9-sektions-mallen i sin header. De ska fortfarande vara
+self-contained och stack-agnostiska där möjligt.
 
 ### Designprinciper
 
