@@ -76,6 +76,14 @@ Otaggade rader gäller alla projekt.
 
 ### MFA + hårdvarunyckel
 
+> **Rekommenderad hårdvarunyckel:** [YubiKey 5C NFC](<AFFILIATE_LINK>) —
+> funkar med alla tjänsterna nedan via WebAuthn/FIDO2. **Köp alltid två**
+> (primär + backup låst hemma). Tappad nyckel utan backup = utelåst från
+> ditt eget bolag.
+> <!-- AFFILIATE_LINK: ersätt placeholdern ovan med din egen affiliate-URL (Yubico/Amazon/etc). Lämna kvar disclosure-raden nedan. -->
+>
+> *Köp via länken stödjer Orangery — affiliate-arvode, ingen extra kostnad för dig.*
+
 - [ ] **GitHub — hårdvarunyckel + MFA**
   Phishing av grundaren är vanligaste sättet småbolag hackas. SMS-MFA räcker inte.
   *Var:* GitHub → Settings → Password and authentication → Two-factor methods → Security keys
