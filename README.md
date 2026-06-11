@@ -28,6 +28,8 @@ för din stack, och köra den lokalt.
 | Namn | Beskrivning | Status | Länk |
 |---|---|---|---|
 | **ticket-master** | Chatta med Opus om utvecklingsidéer → spara samtalet som strukturerad utvecklings-ticket i Postgres. Admin-gated brainstorm-yta + ticket-lista. | `stable` | [`ticket-master/`](./ticket-master/README.md) |
+| **admin-gate** | `allowed_members`-tabell + `is_admin()`-DB-funktion + `requireAdmin()`-middleware. Den minsta möjliga primitiven varje admin-gated feature vilar på. | `stable` | [`admin-gate/`](./admin-gate/README.md) |
+| **project-map** | Auto-genererad `docs/project-map.auto.md` med tabeller/routes/komponenter, concat:as med AI-system-prompten. Alltid färsk kontext utan att ge AI:n runtime filesystem-access. | `draft` | [`project-map/`](./project-map/README.md) |
 
 **Status-betydelser:**
 
