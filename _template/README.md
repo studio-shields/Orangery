@@ -1,6 +1,7 @@
 # <Blueprint-namn> — bygg-blueprint
 
 > **Status:** `draft` <!-- stable | draft | experimental -->
+> **Typ:** feature <!-- feature | operations -->
 > **Stack:** <t.ex. Next.js + Supabase + Anthropic. Skriv "stack-agnostisk" om så är.>
 
 > Kopiera den här filen till `<din-blueprint>/README.md` och fyll i alla
@@ -8,6 +9,10 @@
 >
 > Behåll strukturen — det är konventionen som gör att en Opus-session kan
 > läsa vilken blueprint som helst i Orangery och veta var den hittar vad.
+>
+> **Den här mallen är för feature-blueprints.** För operations-blueprints
+> (manuella rutiner, checklistor, runbooks) — kopiera istället strukturen
+> från `security-checklist/README.md` och anpassa.
 
 ## 1. Vad är det?
 
